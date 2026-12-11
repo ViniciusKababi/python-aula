@@ -1,21 +1,17 @@
-print,("=============================")
-print,("        MERCADO CENTRAL")
-print,("CNPJ: 00.000.000/0001-00")
-print,("-----------------------------")
-print,("ITEM                 VALOR")
-print,("Cafe                 R$  8,90")
-print,("Pao                  R$  2,50")
-print("Queijo               R$ 12,00")
-print,("Leite                R$  5,49")
-print,("-----------------------------")
-print,("TOTAL                R$ 28,89")
-print,("=============================")
-print,("Pagamento aprovado.")
-print,("Obrigado e volte sempre! ")
-      
+print("""
+           =============================
 
-            
+             MERCADO CENTRAL
 
-
-
-            
+           CNPJ: 00.000.000/0001-00
+        -----------------------------
+        ITEM                 VALOR
+        Cafe                 R$  8,90
+        Pao                  R$  2,50
+        Queijo               R$ 12,00
+        Leite                R$  5,49
+        -----------------------------
+        TOTAL                R$ 28,89
+        =============================
+          Pagamento aprovado.
+         Obrigado e volte sempre! """)
