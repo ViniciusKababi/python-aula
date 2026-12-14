@@ -13,7 +13,7 @@ Nome=input("Qual é o seu nome ?")
 sobrenome=input("Qual é o seu sobrenome ?")
 
 #pergunte qual é a idade do candidato  e guarde essa variavel na camada ïdade"
-idade=input("Qual é a sua idade")
+idade=input("Qual é a sua idade ?")
 
 #pergunte a área de interesse  e guarde essa variavel na camada "área"
 área=input("Qual sua área de interesse ?")
