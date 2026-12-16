@@ -47,3 +47,4 @@ else:
          print("Temperatura normal.")
 
 print("----------------")
+print("Monitoramento finalizado")
